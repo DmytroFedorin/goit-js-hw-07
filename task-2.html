@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 2</title>
+    <link rel="stylesheet" href="./css/common.css" />
+  </head>
+  <body>
+    <p><a href="./index.html">Go back</a></p>
+
+    <ul class="gallery"></ul>
+<style>
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+  }
+
+  .gallery-item {
+    flex: 0 1 calc(33.333% - 16px);
+    box-sizing: border-box;
+  }
+
+  .gallery-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  @media (max-width: 768px) {
+    .gallery-item {
+      flex: 0 1 calc(50% - 16px);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .gallery-item {
+      flex: 0 1 100%;
+    }
+  }
+</style>
+    <script src="./js/task-2.js" type="module"></script>
+  </body>
+</html>
